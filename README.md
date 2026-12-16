@@ -14,4 +14,8 @@ O projeto funciona sem instalar dependências. A fonte Bangers é carregada pelo
 
 O HTML organiza os retratos e a área de destaque. O CSS define o cenário e a posição dos elementos. Ao clicar em um retrato, o JavaScript executa a função `escolherPersonagem` e atualiza a página sem recarregá-la.
 
-O botão de câmera faz parte do layout. A função de selfie ainda não foi implementada.
+## Como usar sua foto
+
+Clique em 📸 e selecione **Escolher foto** para abrir uma imagem do aparelho. Para tirar uma selfie, clique em **Abrir câmera**, autorize o acesso e clique em **Tirar foto**. Se a câmera estiver indisponível, use a opção de escolher um arquivo. Para acessar a câmera em um site hospedado, use HTTPS ou execute o projeto em `localhost`.
+
+A foto aparece com o nome **Você**. Ela é processada no navegador, sem upload ou transformação por IA. Trocar de personagem ou recarregar a página descarta a foto.

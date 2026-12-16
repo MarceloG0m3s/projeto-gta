@@ -28,7 +28,7 @@
 <body>
     <p class="nome">Lucia</p>
 
-    <img class="personagem" src="img/lucia.png">
+    <img class="personagem" src="img/lucia.png" alt="Lucia">
     <!-- source = ORIGEM(onde ela tá?) -->
 
     <div class="textos">
@@ -48,14 +48,22 @@
 
         <img onclick="escolherPersonagem('CJ', 'img/cj.png', '#7ed37e')" class="avatar" src="img/cj.png">
 
-        <button class="voce">📸</button>
+        <button class="voce" type="button" aria-label="Tirar ou escolher uma foto" aria-haspopup="dialog">📸</button>
 
     </div>
 
+    <dialog class="seletor" aria-labelledby="titulo-foto">
+        <h2 id="titulo-foto">Sua foto</h2>
+        <p>A foto fica só neste navegador até você trocar de personagem ou recarregar a página.</p>
+        <video autoplay playsinline muted hidden aria-label="Prévia da câmera"></video>
+        <p class="aviso" role="alert"></p>
+        <button type="button" id="abrir-camera">Abrir câmera</button>
+        <button type="button" id="capturar" hidden disabled>Tirar foto</button>
+        <button type="button" id="escolher-foto">Escolher foto</button>
+        <input type="file" id="arquivo" accept="image/*" hidden>
+        <button type="button" id="cancelar">Cancelar</button>
+    </dialog>
+    <script src="scripts.js"></script>
 </body>
-<script src="scripts.js">
-    // source = ORIGEM(onde ele tá?)
-
-</script>
 
 </html>
